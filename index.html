@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phil Kowalski — SWIM. BIKE. RUN. DESTROY.</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&family=Oswald:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav class="nav">
+        <div class="nav__brand">Phil Kowalski ///</div>
+        <div class="nav__links">
+            <a href="#about">ABOUT</a>
+            <a href="#disciplines">DISCIPLINES</a>
+            <a href="#stats">STATS</a>
+            <a href="#contact">CONTACT</a>
+        </div>
+        <button class="nav__toggle" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero__noise"></div>
+        <div class="hero__grid">
+            <div class="hero__title-block">
+                <p class="hero__label">TRIATHLETE / IRONMAN / ENDURANCE MACHINE</p>
+                <h1 class="hero__title">
+                    <span class="hero__title-line">SWIM.</span>
+                    <span class="hero__title-line">BIKE.</span>
+                    <span class="hero__title-line">RUN.</span>
+                </h1>
+                <div class="hero__slash"></div>
+            </div>
+            <div class="hero__stat-block">
+                <div class="hero__stat">
+                    <span class="hero__stat-number" data-count="226">0</span>
+                    <span class="hero__stat-label">KM / FULL IRONMAN</span>
+                </div>
+                <div class="hero__stat">
+                    <span class="hero__stat-number" data-count="3">0</span>
+                    <span class="hero__stat-label">DISCIPLINES</span>
+                </div>
+                <div class="hero__stat">
+                    <span class="hero__stat-number" data-count="1">0</span>
+                    <span class="hero__stat-label">OBSESSION</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero__scroll">
+            <span>SCROLL</span>
+            <div class="hero__scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="about__grid">
+            <div class="about__label-col">
+                <span class="section-label">001 — ABOUT</span>
+            </div>
+            <div class="about__content">
+                <h2 class="about__heading">I DON'T<br>DO<br>COMFORT<br>ZONES.</h2>
+                <div class="about__text-block">
+                    <p>Built through relentless training, forged in open water, tempered on endless roads, and sharpened on the run. Every race is a war against the clock, the course, and the voice that says stop.</p>
+                    <p>This isn't a hobby. It's an identity.</p>
+                </div>
+                <div class="about__tag">EST 2016</div>
+            </div>
+            <div class="about__image-col">
+                <div class="about__image-placeholder">
+                    <img src="0776-dm.jpg" alt="Athlete portrait in Team Optimum tri kit" />
+                    <div class="about__image-border"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DISCIPLINES -->
+    <section class="disciplines" id="disciplines">
+        <div class="disciplines__header">
+            <span class="section-label">002 — DISCIPLINES</span>
+            <h2 class="disciplines__title">THREE WARS.<br>ONE FINISH LINE.</h2>
+        </div>
+        <div class="disciplines__grid">
+            <article class="discipline-card" data-discipline="swim">
+                <div class="discipline-card__number">01</div>
+                <div class="discipline-card__icon">
+                    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M10 60 Q25 40 40 60 Q55 80 70 60 Q85 40 95 55"/>
+                        <path d="M10 50 Q25 30 40 50 Q55 70 70 50 Q85 30 95 45"/>
+                        <circle cx="30" cy="35" r="6"/>
+                        <path d="M36 38 L55 28 L50 45 L65 40"/>
+                    </svg>
+                </div>
+                <h3 class="discipline-card__title">SWIM</h3>
+                <p class="discipline-card__distance">3.8 KM</p>
+                <p class="discipline-card__desc">Open water. No lane lines. No walls to push off. Just you and the abyss beneath.</p>
+                <div class="discipline-card__stripe"></div>
+            </article>
+
+            <article class="discipline-card" data-discipline="bike">
+                <div class="discipline-card__number">02</div>
+                <div class="discipline-card__icon">
+                    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="25" cy="65" r="18"/>
+                        <circle cx="75" cy="65" r="18"/>
+                        <path d="M25 65 L45 35 L65 35 L75 65"/>
+                        <path d="M45 35 L25 65"/>
+                        <path d="M55 35 L75 65"/>
+                        <line x1="40" y1="35" x2="70" y2="35"/>
+                    </svg>
+                </div>
+                <h3 class="discipline-card__title">BIKE</h3>
+                <p class="discipline-card__distance">180 KM</p>
+                <p class="discipline-card__desc">Aerobars. Asphalt. Agony. A hundred miles of controlled suffering at threshold.</p>
+                <div class="discipline-card__stripe"></div>
+            </article>
+
+            <article class="discipline-card" data-discipline="run">
+                <div class="discipline-card__number">03</div>
+                <div class="discipline-card__icon">
+                    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="55" cy="18" r="7"/>
+                        <path d="M50 25 L45 50 L30 75"/>
+                        <path d="M50 25 L60 45 L75 70"/>
+                        <path d="M45 50 L65 45"/>
+                        <path d="M30 75 L20 85"/>
+                        <path d="M75 70 L85 80"/>
+                        <path d="M45 38 L30 30"/>
+                        <path d="M55 38 L72 28"/>
+                    </svg>
+                </div>
+                <h3 class="discipline-card__title">RUN</h3>
+                <p class="discipline-card__distance">42.2 KM</p>
+                <p class="discipline-card__desc">A marathon. After everything else. This is where character is either revealed or destroyed.</p>
+                <div class="discipline-card__stripe"></div>
+            </article>
+        </div>
+    </section>
+
+    <!-- STATS / RACE RESULTS -->
+    <section class="stats" id="stats">
+        <div class="stats__grid">
+            <div class="stats__left">
+                <span class="section-label">003 — NUMBERS</span>
+                <h2 class="stats__title">THE DATA<br>DOESN'T<br>LIE.</h2>
+            </div>
+            <div class="stats__right">
+                <div class="stats__table">
+                    <div class="stats__row stats__row--header">
+                        <span>METRIC</span>
+                        <span>VALUE</span>
+                    </div>
+                    <div class="stats__row">
+                        <span>IRONMAN PR</span>
+                        <span class="stats__value">13:56:23</span>
+                    </div>
+                    <div class="stats__row">
+                        <span>70.3 PR</span>
+                        <span class="stats__value">6:02:44</span>
+                    </div>
+                    <div class="stats__row">
+                        <span>MARATHON PR</span>
+                        <span class="stats__value">4:03:00</span>
+                    </div>
+                    <div class="stats__row">
+                        <span>RACES COMPLETED</span>
+                        <span class="stats__value">10+</span>
+                    </div>
+                    <div class="stats__row">
+                        <span>RACES DNF</span>
+                        <span class="stats__value">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="stats__marquee">
+            <div class="stats__marquee-track">
+                <span>RUN IF YOU CAN, WALK IF YOU HAVE TO, CRAWL IF YOU MUST, JUST NEVER GIVE UP! — RUN IF YOU CAN, WALK IF YOU HAVE TO, CRAWL IF YOU MUST, JUST NEVER GIVE UP! —&nbsp;</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <div class="contact__grid">
+            <div class="contact__left">
+                <span class="section-label">004 — CONTACT</span>
+                <h2 class="contact__title">LET'S<br>TALK.</h2>
+                <p class="contact__text">Speeches, collaborations, data. Or just say what's up.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer__grid">
+            <div class="footer__brand">Phil Kowalski ///</div>
+            <div class="footer__links">
+                <a href="https://www.strava.com/athletes/102441801" target="_blank">STRAVA</a>
+                <a href="https://www.instagram.com/kowalski.phil/" target="_blank">INSTAGRAM</a>
+            </div>
+            <div class="footer__copy">&copy; 2026 — ALL RIGHTS RESERVED. BUILT WITH SUFFERING.</div>
+        </div>
+        <div class="footer__line"></div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
